@@ -12,8 +12,8 @@
 — [KYCnot.me](https://kycnot.me/about#what-is-kyc) [Traduzido do inglês]
 
 #### Por que apenas Bitcoin e Monero?
-> **Bitcoin**: É a centelha inicial da moeda descentralizada. Um projeto sólido com uma comunidade forte. É a criptomoeda mais conhecida e difundida. <br/> 
-> **Monero**: Se você busca dinheiro digital verdadeiramente privado, o Monero é a escolha. Foi projetado para a privacidade, funciona como dinheiro real (fungível), conta com taxas baixas e é apoiado por uma comunidade dedicada e de longa data. <br/> 
+> **Bitcoin:** É a centelha inicial da moeda descentralizada. Um projeto sólido com uma comunidade forte. É a criptomoeda mais conhecida e difundida. <br/> 
+> **Monero:** Se você busca dinheiro digital verdadeiramente privado, o Monero é a escolha. Foi projetado para a privacidade, funciona como dinheiro real (fungível), conta com taxas baixas e é apoiado por uma comunidade dedicada e de longa data. <br/> 
 
 — [KYCnot.me](https://kycnot.me/about#why-only-bitcoin-and-monero) [Traduzido do inglês]
 
@@ -22,17 +22,17 @@
 #### On-Chain
 
 #### Lightning
-- [Wallet of Satoshi](https://www.walletofsatoshi.com/)
-- [Phoenix Wallet](https://phoenix.acinq.co/)
+- [**Wallet of Satoshi**](https://www.walletofsatoshi.com/)
+- [**Phoenix Wallet**](https://phoenix.acinq.co/)
 
 #### Liquid
-- [Blockstream Green](https://blockstream.com/app)
-- [Aqua by JAN3](https://aqua.net/)
-- [SideSwap](https://sideswap.io/)
+- [**Blockstream Green**](https://blockstream.com/app)
+- [**Aqua by JAN3**](https://aqua.net/)
+- [**SideSwap**](https://sideswap.io/)
 
 #### Spark
 
-#### Arc
+#### Ark
 
 #### DePix
 > Qualquer carteira compatível com a [Liquid Network](#liquid) pode armazenar e transacionar DePix.
