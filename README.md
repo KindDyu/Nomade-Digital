@@ -1,8 +1,8 @@
-## § | Índice ────────────────────────────────────────────────────
-1. [Introdução](#Introdução)
-2. [Carteiras](#Carteiras)
+## § | Índice ─────────────────────────────────────────────────
+1. [Introdução](#--introdução-)
+2. [Carteiras](#--carteiras-)
 
-### Introdução
+## 01 | Introdução ────────────────────────────────────────────
 
 #### O que é KYC?
 > KYC significa _Know Your Customer_ (Identifique o seu Cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo. <br/> 
@@ -16,7 +16,7 @@
 
 — [KYCnot.me](https://kycnot.me/about#why-only-bitcoin-and-monero) [Traduzido do inglês]
 
-## § | Carteiras ──────────────────────────────────────────────────
+## 02 | Carteiras ───────────────────────────────────────────────
 
 #### On-Chain
 
@@ -34,6 +34,6 @@
 #### Arc
 
 #### DePix
-> Qualquer carteira compatível com a [Liquid Network](#Liquid) pode armazenar e transacionar DePix.
+> Qualquer carteira compatível com a [Liquid Network](#liquid) pode armazenar e transacionar DePix.
 
 — [DePix](https://depix.info/?lang=pt#wallets)
