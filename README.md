@@ -2,7 +2,7 @@
 1. [Introdução](#01--introdução-)
 2. [Carteiras](#02--carteiras-)
 
-## 01 | Introdução ─────────────────────────────────────────
+## 01 | Introdução ───────────────────────────────────────
 
 #### O que é KYC?
 > KYC significa _Know Your Customer_ (Identifique o seu Cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo. <br/> 
