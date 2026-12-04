@@ -29,8 +29,10 @@
 - [**Blockstream Green**](https://blockstream.com/app)
 - [**Aqua by JAN3**](https://aqua.net/)
 - [**SideSwap**](https://sideswap.io/)
+- [**Satsails**](https://www.satsails.com/)
 
 #### Spark
+- [**DepixWallet**](https://depixwallet.com/)
 
 #### Ark
 
