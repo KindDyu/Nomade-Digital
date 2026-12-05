@@ -37,8 +37,7 @@
 ### On-Chain · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain-camada-base)
 > Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
 
-- [**Sparrow Wallet**](https://sparrowwallet.com/) *(Desktop)*
-- [**BlueWallet**](https://bluewallet.io/) *(Mobile)*
+- [**BlueWallet**](https://bluewallet.io/)
 
 ### Lightning · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#2-lightning-network-pagamentos-instant%C3%A2neos-layer-2)
 > Rede de pagamentos construída sobre Bitcoin, em operação desde 2018. Os canais permitem realizar pagamentos sem registrar cada operação individualmente na blockchain; abrir ou fechar um canal pode envolver uma transação on-chain.
@@ -61,8 +60,6 @@
 
 ### Ark · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#5-ark-protocolo-de-utxos-virtuais-vtxos)
 > Protocolo de pagamentos que utiliza VTXOs, ou UTXOs virtuais, e rodadas coordenadas. O usuário não precisa administrar um canal Lightning tradicional, mas o funcionamento depende de um servidor ou operador.
-
-- [**Bark**](https://github.com/ark-network/bark) *(Open-Source / CLI)*
 
 ### DePix · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix-stablecoin-de-brl-na-liquid)
 > Ativo emitido na Liquid Network. Carteiras compatíveis com a [Liquid](#liquid--saiba-mais-) podem armazenar e transacionar DePix.
