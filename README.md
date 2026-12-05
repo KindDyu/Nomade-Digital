@@ -1,7 +1,7 @@
-Este guia reúne ferramentas, carteiras e práticas para quem busca **autonomia financeira e privacidade**, eliminando intermediários e pontos centrais de falha no uso do dinheiro digital.
+> A privacidade financeira é um direito. Este guia reúne recursos para quem busca **soberania, dinheiro incensurável e o menor rastro de vigilância possível**.
 
 <!-- ## § | Índice ────────────────────────────────────────── -->
-<img src="assets/Índice.webp">
+<img src="assets/Índice.webp" alt="Índice">
 
 1. [Introdução](#introducao)
 2. [Carteiras](#carteiras)
@@ -12,7 +12,7 @@ Este guia reúne ferramentas, carteiras e práticas para quem busca **autonomia 
   <img src="assets/Introdução.webp" alt="Introdução">
 </a>
 
-#### O que é KYC?
+### O que é KYC?
 
 > KYC significa *Know Your Customer* (Conheça seu cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo.
 >
@@ -20,7 +20,7 @@ Este guia reúne ferramentas, carteiras e práticas para quem busca **autonomia 
 
 — [KYCnot.me](https://kycnot.me/about#what-is-kyc) [Traduzido do inglês]
 
-#### Por que apenas Bitcoin e Monero?
+### Por que apenas Bitcoin e Monero?
 
 > **Bitcoin:** É a centelha inicial da moeda descentralizada. Um projeto sólido com uma comunidade forte. É a criptomoeda mais conhecida e difundida.
 >
@@ -36,6 +36,9 @@ Este guia reúne ferramentas, carteiras e práticas para quem busca **autonomia 
 
 ### On-Chain · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain-camada-base)
 > Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
+
+- [**Sparrow Wallet**](https://sparrowwallet.com/) *(Desktop)*
+- [**BlueWallet**](https://bluewallet.io/) *(Mobile)*
 
 ### Lightning · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#2-lightning-network-pagamentos-instant%C3%A2neos-layer-2)
 > Rede de pagamentos construída sobre Bitcoin, em operação desde 2018. Os canais permitem realizar pagamentos sem registrar cada operação individualmente na blockchain; abrir ou fechar um canal pode envolver uma transação on-chain.
@@ -58,6 +61,8 @@ Este guia reúne ferramentas, carteiras e práticas para quem busca **autonomia 
 
 ### Ark · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#5-ark-protocolo-de-utxos-virtuais-vtxos)
 > Protocolo de pagamentos que utiliza VTXOs, ou UTXOs virtuais, e rodadas coordenadas. O usuário não precisa administrar um canal Lightning tradicional, mas o funcionamento depende de um servidor ou operador.
+
+- [**Bark**](https://github.com/ark-network/bark) *(Open-Source / CLI)*
 
 ### DePix · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix-stablecoin-de-brl-na-liquid)
 > Ativo emitido na Liquid Network. Carteiras compatíveis com a [Liquid](#liquid--saiba-mais-) podem armazenar e transacionar DePix.
