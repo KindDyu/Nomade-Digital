@@ -1,12 +1,12 @@
 <!-- ## § | Índice ────────────────────────────────────────── -->
 <img src="assets/Índice.webp">
 
-1. [Introdução](#01--introdução-)
-2. [Carteiras](#02--carteiras-)
+1. [Introdução](#01-introdução)
+2. [Carteiras](#02-carteiras)
 
 
 <!--  ## 01 | Introdução ───────────────────────────────────── -->
-<img src="assets/Introdução.webp">
+<img href="#1-introdução" src="assets/Introdução.webp">
 
 #### O que é KYC?
 > KYC significa _Know Your Customer_ (Identifique o seu Cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo. <br/> 
@@ -21,7 +21,7 @@
 — [KYCnot.me](https://kycnot.me/about#why-only-bitcoin-and-monero) [Traduzido do inglês]
 
 <!-- ## 02 | Carteiras ────────────────────────────────────── -->
-<img src="assets/Carteiras.webp">
+<img href="#02-carteiras" src="assets/Carteiras.webp">
 
 #### On-Chain
 
