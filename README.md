@@ -1,3 +1,5 @@
+Este guia reúne ferramentas, carteiras e práticas para quem busca **autonomia financeira e privacidade**, eliminando intermediários e pontos centrais de falha no uso do dinheiro digital.
+
 <!-- ## § | Índice ────────────────────────────────────────── -->
 <img src="assets/Índice.webp">
 
@@ -60,7 +62,7 @@
 ### DePix · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix-stablecoin-de-brl-na-liquid)
 > Ativo emitido na Liquid Network. Carteiras compatíveis com a [Liquid](#liquid--saiba-mais-) podem armazenar e transacionar DePix.
 
-### Monero · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix-stablecoin-de-brl-na-liquid)
+### Monero · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#7-monero-privacidade-por-padr%C3%A3o)
 > Criptomoeda com blockchain própria e Proof of Work, usando o algoritmo RandomX. A privacidade é integrada por padrão: assinaturas em anel ocultam qual saída foi gasta, endereços furtivos dificultam identificar o destinatário e RingCT esconde os valores. Os blocos são produzidos, em média, a cada dois minutos. Isso não garante anonimato absoluto: dados externos e metadados de rede ainda podem revelar informações.
 
 - [**Cake Wallet**](https://cakewallet.com/)
