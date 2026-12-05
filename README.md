@@ -12,7 +12,7 @@
 
 #### O que é KYC?
 
-> KYC significa *Know Your Customer* (Identifique o seu Cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo.
+> KYC significa *Know Your Customer* (Conheça seu cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo.
 >
 > A realidade é que o KYC é um **ataque direto à nossa privacidade** e coloca a sociedade em desvantagem contra os governos. **Os criminosos de fato não se importam com políticas de KYC**. Eles sabem perfeitamente como evitá-las, usando empresas de fachada, laranjas e bancos cúmplices. Na verdade, a maioria deles usa o sistema fiduciário e nem mesmo precisa de criptomoedas.
 
