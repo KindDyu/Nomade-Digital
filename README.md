@@ -34,39 +34,39 @@
   <img src="assets/Carteiras.webp" alt="Carteiras">
 </a>
 
-### On-Chain · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain-camada-base)
+### On-Chain · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain-camada-base)
 > Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
 
-- [**BlueWallet**](https://bluewallet.io/)
+- [BlueWallet](https://bluewallet.io/)
 
-### Lightning · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#2-lightning-network-pagamentos-instant%C3%A2neos-layer-2)
+### Lightning · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#2-lightning-network-pagamentos-instant%C3%A2neos-layer-2)
 > Rede de pagamentos construída sobre Bitcoin, em operação desde 2018. Os canais permitem realizar pagamentos sem registrar cada operação individualmente na blockchain; abrir ou fechar um canal pode envolver uma transação on-chain.
 
-- [**Wallet of Satoshi**](https://www.walletofsatoshi.com/)
-- [**Phoenix Wallet**](https://phoenix.acinq.co/)
+- [Wallet of Satoshi](https://www.walletofsatoshi.com/)
+- [Phoenix Wallet](https://phoenix.acinq.co/)
 
-### Liquid · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#3-liquid-network-sidechain-federada)
+### Liquid · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#3-liquid-network-sidechain-federada)
 > Sidechain do Bitcoin criada em 2018 e operada por uma federação de empresas. O L-BTC é usado para movimentar valor e pagar taxas na rede, que também suporta outros ativos. Confidential Transactions podem ocultar valores e tipos de ativo, mas não tornam toda a atividade invisível.
 
-- [**Blockstream Green**](https://blockstream.com/app)
-- [**Aqua by JAN3**](https://aqua.net/)
-- [**SideSwap**](https://sideswap.io/)
-- [**Satsails**](https://www.satsails.com/)
+- [Blockstream Green](https://blockstream.com/app)
+- [Aqua by JAN3](https://aqua.net/)
+- [SideSwap](https://sideswap.io/)
+- [Satsails](https://www.satsails.com/)
 
-### Spark · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#4-spark-layer-2-via-statechains)
+### Spark · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#4-spark-layer-2-via-statechains)
 > Infraestrutura de pagamentos sobre Bitcoin que usa mecanismos de assinatura distribuída, incluindo FROST. As garantias dependem da implementação, dos operadores participantes e da carteira utilizada.
 
-- [**DepixWallet**](https://depixwallet.com/)
+- [DepixWallet](https://depixwallet.com/)
 
-### Ark · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#5-ark-protocolo-de-utxos-virtuais-vtxos)
+### Ark · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#5-ark-protocolo-de-utxos-virtuais-vtxos)
 > Protocolo de pagamentos que utiliza VTXOs, ou UTXOs virtuais, e rodadas coordenadas. O usuário não precisa administrar um canal Lightning tradicional, mas o funcionamento depende de um servidor ou operador.
 
-### DePix · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix-stablecoin-de-brl-na-liquid)
+### DePix · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix-stablecoin-de-brl-na-liquid)
 > Ativo emitido na Liquid Network. Carteiras compatíveis com a [Liquid](#liquid--saiba-mais-) podem armazenar e transacionar DePix.
 
-### Monero · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#7-monero-privacidade-por-padr%C3%A3o)
+### Monero · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#7-monero-privacidade-por-padr%C3%A3o)
 > Criptomoeda com blockchain própria e Proof of Work, usando o algoritmo RandomX. A privacidade é integrada por padrão: assinaturas em anel ocultam qual saída foi gasta, endereços furtivos dificultam identificar o destinatário e RingCT esconde os valores. Os blocos são produzidos, em média, a cada dois minutos. Isso não garante anonimato absoluto: dados externos e metadados de rede ainda podem revelar informações.
 
-- [**Cake Wallet**](https://cakewallet.com/)
-  - [**Monero.com**](https://monero.com/)
-- [**Monerujo**](https://www.monerujo.app/)
+- [Cake Wallet](https://cakewallet.com/)
+  - [Monero.com](https://monero.com/)
+- [Monerujo](https://www.monerujo.app/)
