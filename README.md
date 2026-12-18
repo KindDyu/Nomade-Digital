@@ -1,16 +1,13 @@
 > A privacidade financeira é um direito. Este guia reúne recursos para quem busca **soberania, dinheiro incensurável e o menor rastro de vigilância possível**.
 
 <!-- ## § | Índice ────────────────────────────────────────── -->
-<img src="assets/Índice.webp" alt="Índice">
+<h1 align="center" id="Índice">§ | Índice</h1>
 
 1. [Introdução](#introducao)
 2. [Carteiras](#carteiras)
 
 <!--  ## 01 | Introdução ───────────────────────────────────── -->
-<a id="introducao"></a>
-<a href="#introducao">
-  <img src="assets/Introdução.webp" alt="Introdução">
-</a>
+<h1 align="center" id="introducao">01 | Introdução</h1>
 
 ### O que é KYC?
 
@@ -29,10 +26,7 @@
 — [KYCnot.me](https://kycnot.me/about#why-only-bitcoin-and-monero) [Traduzido do inglês]
 
 <!-- ## 02 | Carteiras ────────────────────────────────────── -->
-<a id="carteiras"></a>
-<a href="#carteiras">
-  <img src="assets/Carteiras.webp" alt="Carteiras">
-</a>
+<h1 align="center" id="carteiras">02 | Carteiras</h1>
 
 ### On-Chain · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain-camada-base)
 > Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
