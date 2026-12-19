@@ -43,9 +43,8 @@
 > Sidechain do Bitcoin criada em 2018 e operada por uma federação de empresas. O L-BTC é usado para movimentar valor e pagar taxas na rede, que também suporta outros ativos. Confidential Transactions podem ocultar valores e tipos de ativo, mas não tornam toda a atividade invisível.
 
 - [Blockstream Green](https://blockstream.com/app)
-- [Aqua by JAN3](https://aqua.net/)
+- [AQUA Wallet](https://aqua.net/)
 - [SideSwap](https://sideswap.io/)
-- [Satsails](https://www.satsails.com/)
 
 ### Spark · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#4-spark-layer-2-via-statechains)
 > Infraestrutura de pagamentos sobre Bitcoin que usa mecanismos de assinatura distribuída, incluindo FROST. As garantias dependem da implementação, dos operadores participantes e da carteira utilizada.
@@ -61,6 +60,11 @@
 ### Monero · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#7-monero-privacidade-por-padr%C3%A3o)
 > Criptomoeda com blockchain própria e Proof of Work, usando o algoritmo RandomX. A privacidade é integrada por padrão: assinaturas em anel ocultam qual saída foi gasta, endereços furtivos dificultam identificar o destinatário e RingCT esconde os valores. Os blocos são produzidos, em média, a cada dois minutos. Isso não garante anonimato absoluto: dados externos e metadados de rede ainda podem revelar informações.
 
-- [Cake Wallet](https://cakewallet.com/)
-  - [Monero.com](https://monero.com/)
+- [Monero.com](https://monero.com/)
 - [Monerujo](https://www.monerujo.app/)
+
+### Multi-wallet
+> Aplicativos que integram múltiplas camadas (On-Chain, Lightning, Liquid) ou diferentes blockchains em uma única interface. Permitem gerenciar contas e sementes independentes, além de frequentemente oferecerem trocas (swaps) entre redes. A conveniência de centralizar a gestão pode trazer trade-offs de complexidade e maior dependência de serviços de roteamento ou terceiros para certas camadas.
+- [Satsails](https://www.satsails.com/)
+- [Unstoppable](https://unstoppable.money/)
+- [Cake Wallet](https://cakewallet.com/)
