@@ -11,6 +11,7 @@
 
 ### O que é KYC?
 
+> [!IMPORTANT]
 > KYC significa *Know Your Customer* (Conheça seu cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo.
 >
 > A realidade é que o KYC é um **ataque direto à nossa privacidade** e coloca a sociedade em desvantagem contra os governos. **Os criminosos de fato não se importam com políticas de KYC**. Eles sabem perfeitamente como evitá-las, usando empresas de fachada, laranjas e bancos cúmplices. Na verdade, a maioria deles usa o sistema fiduciário e nem mesmo precisa de criptomoedas.
@@ -19,6 +20,7 @@
 
 ### Por que apenas Bitcoin e Monero?
 
+> [!IMPORTANT]
 > **Bitcoin:** É a centelha inicial da moeda descentralizada. Um projeto sólido com uma comunidade forte. É a criptomoeda mais conhecida e difundida.
 >
 > **Monero:** Se você busca dinheiro digital verdadeiramente privado, o Monero é a escolha. Foi projetado para a privacidade, funciona como dinheiro físico em espécie (fungível), conta com taxas baixas e é apoiado por uma comunidade dedicada e de longa data.
@@ -29,17 +31,20 @@
 <h1 align="center" id="carteiras">02 | Carteiras</h1>
 
 ### On-Chain · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain)
+> [!NOTE]
 > Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
 
 - [BlueWallet](https://bluewallet.io/)
 
 ### Lightning · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#2-lightning-network)
+> [!NOTE]
 > Rede de pagamentos construída sobre Bitcoin, em operação desde 2018. Os canais permitem realizar pagamentos sem registrar cada operação individualmente na blockchain; abrir ou fechar um canal pode envolver uma transação on-chain.
 
 - [Wallet of Satoshi](https://www.walletofsatoshi.com/)
 - [Phoenix Wallet](https://phoenix.acinq.co/)
 
 ### Liquid · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#3-liquid-network)
+> [!NOTE]
 > Sidechain do Bitcoin criada em 2018 e operada por uma federação de empresas. O L-BTC é usado para movimentar valor e pagar taxas na rede, que também suporta outros ativos. Confidential Transactions podem ocultar valores e tipos de ativo, mas não tornam toda a atividade invisível.
 
 - [Blockstream Green](https://blockstream.com/app)
@@ -47,23 +52,28 @@
 - [SideSwap](https://sideswap.io/)
 
 ### Spark · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#4-spark)
+> [!NOTE]
 > Infraestrutura de pagamentos sobre Bitcoin que usa mecanismos de assinatura distribuída, incluindo FROST. As garantias dependem da implementação, dos operadores participantes e da carteira utilizada.
 
 - [DepixWallet](https://depixwallet.com/)
 
 ### Ark · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#5-ark)
+> [!NOTE]
 > Protocolo de pagamentos que utiliza VTXOs, ou UTXOs virtuais, e rodadas coordenadas. O usuário não precisa administrar um canal Lightning tradicional, mas o funcionamento depende de um servidor ou operador.
 
 ### DePix · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix)
+> [!NOTE]
 > Ativo emitido na Liquid Network. Carteiras compatíveis com a [Liquid](#liquid--saiba-mais-) podem armazenar e transacionar DePix.
 
 ### Monero · [Saiba mais →](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#7-monero)
+> [!NOTE]
 > Criptomoeda com blockchain própria e Proof of Work, usando o algoritmo RandomX. A privacidade é integrada por padrão: assinaturas em anel ocultam qual saída foi gasta, endereços furtivos dificultam identificar o destinatário e RingCT esconde os valores. Os blocos são produzidos, em média, a cada dois minutos. Isso não garante anonimato absoluto: dados externos e metadados de rede ainda podem revelar informações.
 
 - [Monero.com](https://monero.com/)
 - [Monerujo](https://www.monerujo.app/)
 
 ### Multi-wallet
+> [!NOTE]
 > Aplicativos que integram múltiplas camadas (On-Chain, Lightning, Liquid) ou diferentes blockchains em uma única interface. Permitem gerenciar contas e sementes independentes, além de frequentemente oferecerem trocas (swaps) entre redes. A conveniência de centralizar a gestão pode trazer trade-offs de complexidade e maior dependência de serviços de roteamento ou terceiros para certas camadas.
 - [Satsails](https://www.satsails.com/)
 - [Unstoppable](https://unstoppable.money/)
