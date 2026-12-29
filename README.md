@@ -78,3 +78,16 @@
 - [Satsails](https://www.satsails.com/)
 - [Unstoppable](https://unstoppable.money/)
 - [Cake Wallet](https://cakewallet.com/)
+
+<!--
+### Hardware Wallets
+> [!NOTE]
+> Dispositivos físicos que armazenam as chaves privadas offline e assinam transações sem expor as chaves a um computador ou celular conectado à internet. A transação é preparada em uma carteira de software (watch-only), enviada ao dispositivo para confirmação e assinatura, e só então é transmitida à rede. A segurança depende do chip seguro (secure element), do firmware e do modelo de comunicação (USB, Bluetooth, QR code, microSD). Firmware fechado amplia a superfície de confiança; firmware aberto permite auditoria independente.
+
+- [Trezor Safe 3](https://trezor.io/pt-br/trezor-safe-3) (R$ 233)
+- [Trezor Safe 5](https://trezor.io/pt-br/trezor-safe-5) (R$ 476)
+- [Trezor Safe 7](https://trezor.io/pt-br/trezor-safe-7) (R$ 1,072)
+- [Ledger Nano S Plus](https://shop.ledger.com/pt/products/ledger-nano-s-plus) (R$ 287)
+- [Ledger Nano Gen5](https://shop.ledger.com/pt/pages/ledger-nano-gen5) (R$ 1.049)
+- [Ledger Flex](https://shop.ledger.com/pt/pages/ledger-flex) (R$ 1.459)
+-->
