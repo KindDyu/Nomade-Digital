@@ -30,30 +30,30 @@
 
 ## Custódia: Custodial vs. Não-Custodial
 
-- **Custodial (Centralizado):** Uma empresa (como uma corretora ou serviço web) guarda as chaves privadas por você. É como deixar dinheiro no banco: oferece a conveniência de recuperar a conta caso esqueça a senha, mas você não possui soberania. Se a instituição quebrar, sofrer intervenção judicial ou congelar sua conta, você perde o acesso imediato ao seu capital.
+**Custodial (Centralizado):** Uma empresa guarda as chaves privadas por você, como se fosse um banco tradicional. É prático: se esquecer a senha, pode recuperar a conta. Mas você não tem controle total. Se a empresa falir, sofrer um ataque ou ser forçada a congelar sua conta, você perde o acesso imediato ao seu dinheiro.
 
 > [!IMPORTANT]
 > **"Not your keys, not your coins"** *(Se não são suas chaves, não são suas moedas).*
 
-- **Não-Custodial (Soberano):** Apenas você detém as chaves privadas. Nenhuma empresa, governo ou terceiro pode congelar, confiscar ou impedir suas transações. A soberania é total, mas a responsabilidade pelo backup também é: se você perder suas palavras de recuperação (*seed phrase*), não existe suporte técnico para reaver o saldo.
+**Não-Custodial (Soberano):** Você é o único dono das chaves privadas. Nenhuma empresa, governo ou terceiro pode congelar, confiscar ou impedir suas transações. Total liberdade, mas também total responsabilidade: se perder as 12/24 palavras de recuperação (seed phrase), não há suporte para reaver o saldo.
 
 > [!CAUTION]
-> **Regras de ouro para sua chave de recuperação (Seed Phrase):**
-> - NUNCA tire fotos, capturas de tela ou cópias digitais.
-> - NUNCA salve em computadores, celulares, blocos de notas ou serviços em nuvem.
-> - NUNCA envie ou digite suas 12/24 palavras para ninguém (equipes de suporte legítimas jamais pedirão suas palavras).
-> - Guarde anotado à mão em papel resistente ou, preferencialmente, gravado em uma placa de aço.
+> **Regras de ouro para sua seed phrase (palavras de recuperação):**
+> - **NUNCA** tire fotos, prints ou salve em serviços online (Google Drive, iCloud, etc.).
+> - **NUNCA** digite suas palavras em computadores ou celulares.
+> - **NUNCA** envie ou compartilhe com ninguém — até mesmo equipes de suporte legítimas não precisam disso.
+> - Guarde anotado em papel resistente ou, preferencialmente, gravado em uma placa de aço.
 
 ---
 
 ## Conectividade: Hot Wallet vs. Cold Wallet
 
-- **Hot Wallet (Carteira Quente):** Aplicativos instalados em computadores ou celulares conectados à internet. Proporcionam muita agilidade para transacionar no dia a dia, mas possuem maior superfície de ataque por estarem expostos a vírus, malwares e invasões no sistema operacional.
+**Hot Wallet (Carteira Quente):** Aplicativos ou extensões de navegador que conectam à internet. Oferecem agilidade para transações diárias, mas ficam expostos a vírus, malwares e invasões no sistema operacional.
 
 > [!TIP]
 > **Uso recomendado:** Pequenas quantias, despesas cotidianas e pagamentos instantâneos (como na Lightning Network).
 
-- **Cold Wallet (Carteira Fria):** Dispositivos ou métodos que mantêm as chaves privadas 100% isoladas da internet (como Hardware Wallets dedicadas ou computadores *air-gapped*). As transações são assinadas em ambiente offline antes de serem enviadas para a rede.
+**Cold Wallet (Carteira Fria):** Dispositivos físicos ou métodos que mantêm as chaves privadas 100% isoladas da internet, como hardware wallets dedicados ou computadores air-gapped. As transações são assinadas offline antes de serem enviadas à rede.
 
 > [!TIP]
 > **Uso recomendado:** Armazenamento seguro de longo prazo da sua reserva de valor e economias principais.
@@ -124,27 +124,82 @@
 
 <h1 align="center" id="comprando">03 | Comprando criptomoedas</h1>
 
-## O perigo
+## O PERIGO
 
-O maior risco ao adquirir criptomoedas através de vias tradicionais com [KYC](#o-que-é-kyc) não é apenas o escrutínio governamental, é a fragilidade da custódia dos seus dados pessoais.
+> [!CAUTION]
+> Quando você compra criptomoedas através de uma corretora que pede seu documento e comprovante de residência, você não está apenas dando seus dados, está **entregando a chave da sua identidade digital**.
+>
+> **O que acontece:**
+> - Seus documentos vão para um banco de dados centralizado.
+> - Esse banco de dados será invadido (e já foi invadido várias vezes).
+> - Seus CPFs serão vendidos e usados em golpes, sequestros e fraudes.
+>
+> **A solução?** Use Bitcoin ou Monero para comprar criptomoedas, mas lembre-se: se o método de compra exigiu seu documento, você já perdeu parte da privacidade.
+>
+> **Exemplos reais:**
+> 
+> > **Vazamento pode ser o mais lesivo do Brasil”, segundo especialista**
+> > 
+> > Especialistas (como a PSafe) alertaram que o vazamento com **223,74 milhões de CPFs** — incluindo pessoas já falecidas — poderia ser **o mais lesivo da história do Brasil**, pois expõe dados como nome, data de nascimento, e ainda está associado a uma base maior com foto, endereço, telefone, score de crédito, salário e benefícios do INSS. A Serasa negou ser a fonte; a Secretaria Nacional do Consumidor abriu investigação.
+> 
+> — [Infomoney, 2021 ↗](https://www.infomoney.com.br/consumo/223-milhoes-de-cpfs-vazamento-pode-ser-o-mais-lesivo-do-brasil-diz-especialista/)
+> 
+> > **Base com informações de 223 milhões de brasileiros vendida por R$ 95 mil**
+> > 
+> > A base com dados de **223 milhões de brasileiros** foi anunciada à venda em fórum de hackers por **0,3 bitcoin (≈ R$ 95 mil)**. O vendedor alegou que os dados vieram do sistema do **Poupatempo** (SP), versão negada pela Prodesp. Uma amostra gratuita de 10 milhões de registros (com duplicados) foi liberada para atrair compradores; o pacote completo trazia e-mail, WhatsApp, celular e endereço por CPF.
+> 
+> — [ESET, 2021 ↗](https://www.eset.com/blog/pt/miscellaneous/base-com-informacoes-de-223-milhoes-de-brasileiros-e-vendida-por-r-95-mil/)
+> 
+> > **PF investiga obtenção ilícita e vazamento de dados da Receita Federal**
+> > 
+> > A **Polícia Federal** deflagrou a **Operação Exfil (Dataleaks)**, autorizada por Alexandre de Moraes no inquérito das fake news, para investigar a **obtenção ilícita e venda de dados fiscais sigilosos** da Receita Federal e do Coaf de autoridades (ministros do STF, PGR e familiares). Três servidores da Receita e um do Serpro foram presos; o principal alvo, o empresário **Marcelo Paes Fernandez Conde**, pagava ~R$ 4,5 mil em espécie por lista de acessos.
+> 
+> — [Governo, 2026 ↗](https://www.gov.br/pf/pt-br/assuntos/noticias/2026/04/policia-federal-investiga-obtencao-ilicita-e-vazamento-de-dados-da-receita-federal)
 
-Toda vez que você envia uma foto do seu documento e comprovante de residência para uma corretora ou instituição financeira, você alimenta um banco de dados que, historicamente, se tornará alvo de invasões. No Brasil, vazamentos massivos de CPFs e dados fiscais alimentam diariamente redes de engenharia social, sequestros e golpes direcionados.
+## Comprando Bitcoin via Depix e DepixSwap
 
-**Exemplos históricos:**
-- 2021: [“Vazamento pode ser o mais lesivo do Brasil”, segundo especialista ↗](https://www.infomoney.com.br/consumo/223-milhoes-de-cpfs-vazamento-pode-ser-o-mais-lesivo-do-brasil-diz-especialista/) **(Infomoney)**
-- 2021: [Base com informações de 223 milhões de brasileiros vendida por R$ 95 mil ↗](https://www.eset.com/blog/pt/miscellaneous/base-com-informacoes-de-223-milhoes-de-brasileiros-e-vendida-por-r-95-mil/) **(ESET)**
-- 2026: [PF investiga obtenção ilícita e vazamento de dados da Receita Federal ↗](https://www.gov.br/pf/pt-br/assuntos/noticias/2026/04/policia-federal-investiga-obtencao-ilicita-e-vazamento-de-dados-da-receita-federal) **(Governo)**
+> [!WARNING]
+> **Aviso de privacidade (Soft-KYC):**
+> Este método não exige envio de fotos de documentos (selfie), mas **utiliza seu CPF e a chave Pix bancária para validação**. Isso significa que a operadora do swap sabe quem é você. É uma excelente porta de entrada pela praticidade, mas **não garante anonimato total**. Para compras 100% anônimas e sem vínculo com seu CPF, utilize plataformas P2P descentralizadas como [RoboSats ↗](https://learn.robosats.com/) ([Verifique o nível de privacidade no KYCnot.me ↗](https://kycnot.me/service/robosats)) ou [Bisq ↗](https://bisq.network/) ([Verifique o nível de privacidade no KYCnot.me ↗](https://kycnot.me/service/bisq)).
 
-O Bitcoin e o Monero funcionam como ferramentas de **autodefesa financeira**. Contudo, ferramentas potentes exigem disciplina: se a entrada (o método de compra) estiver atrelada à sua identidade física, o propósito da privacidade on-chain é anulado logo na origem.
+---
 
-## Como adquirir sem KYC (Peer-to-Peer e Swaps)
+### Etapa 1: Cadastro e Validação na Depix.Online
 
-Para preservar sua identidade, priorize canais diretos entre pessoas (P2P) ou pontes que não exijam verificação de identidade:
+1. Acesse o site oficial da [**Depix.Online ↗**](https://depix.online/).
+2. Insira seu **CPF ou CNPJ**:
+   - Caso seja seu primeiro acesso, surgirá o aviso: *"Cliente não encontrado ou não verificado"*.
+   - Clique em **Criar conta** para prosseguir.
+3. **Validação bancária:**
+   - Confirme seus dados e aceite os termos de uso.
+   - O sistema gerará uma cobrança Pix de **R$ 1,00** para validação de titularidade da conta bancária.
+   - Realize o pagamento pelo aplicativo do seu banco.
+4. **Período de liberação:**
+   - Após a confirmação, o sistema leva **24 horas** para autorizar o documento para swaps.
+   - Assim que o prazo expirar e o status constar como liberado, avance para a próxima etapa.
 
-### 1. Peer-to-Peer (P2P)
-- [RoboSats](https://learn.robosats.com/) · [Ficha no KYCnot.me ↗](https://kycnot.me/service/robosats): Plataforma de câmbio de bitcoins ponto a ponto sem KYC que funciona exclusivamente no Navegador Tor, liquidando transações pela rede Lightning, com cada ordem sendo realizada por meio de um novo avatar de robô.
-- [Bisq](https://bisq.network/) · [Ficha no KYCnot.me ↗](https://kycnot.me/service/bisq): Rede descentralizada de câmbio de bitcoins operada como um aplicativo de código aberto para desktop, na qual as negociações são realizadas diretamente entre os usuários, sem que nenhuma empresa administre o livro de ordens.
+---
 
-### 2. Swaps
-- [DePix](https://depix.online/) + [SideSwap](https://sideswap.io/) · [Comprando passo a passo ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Comprando-Bitcoin#depixonline-e-depixswap): Combinação que permite adquirir Reais tokenizados na Liquid Network via Pix sem intermediários centralizados e trocá-los de forma direta e confidencial por Bitcoin.
+### Etapa 2: Executando o Swap na DepixSwap
 
+1. Acesse o site da [**DepixSwap ↗**](https://depixswap.com/).
+2. **Verificação no atendimento:**
+   - Clique no ícone de chat (💬) no canto da tela e selecione a opção **"Verificar CPF/CNPJ"**.
+   - O assistente virtual (Dex) solicitará o documento. Digite o mesmo CPF/CNPJ validado na Etapa 1.
+   - Ao receber a confirmação de documento liberado, feche a janela de chat.
+3. **Iniciando a compra:**
+   - Digite o valor em Reais que deseja converter.
+   - Insira o **endereço da sua carteira** de destino (certifique-se de que a rede selecionada coincide com a carteira informada: On-Chain, Lightning ou Liquid).
+   - Insira novamente o seu CPF/CNPJ cadastrado para geração da ordem.
+4. **Pagamento:**
+   - Copie o código Pix exibido na tela.
+   - Realize o pagamento em até **15 minutos** (a chave expira após esse período).
+   - Guarde o **ID da transação** exibido na tela para o caso de precisar de suporte.
+5. **Recebimento:**
+   - Assim que a rede bancária compensar o Pix, a transação é processada e os satoshis são enviados diretamente para a sua carteira.
+
+---
+
+> [!TIP]
+> **Dica de privacidade:**
+> Como este método vinculou seu CPF à transação, evite usar esse mesmo endereço de carteira para receber fundos que você deseja manter estritamente anônimos. Se desejar quebrar o rastro dessa compra, considere enviar os fundos posteriormente para uma carteira de [Monero](#monero--saiba-mais-) ou utilizar técnicas de CoinJoin.
