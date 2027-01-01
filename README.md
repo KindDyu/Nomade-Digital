@@ -129,28 +129,29 @@
 > [!CAUTION]
 > Quando você compra criptomoedas através de uma corretora que pede seu documento e comprovante de residência, você não está apenas dando seus dados, está **entregando a chave da sua identidade digital**.
 >
-> **O que acontece:**
+> ### **O que acontece:**
 > - Seus documentos vão para um banco de dados centralizado.
 > - Esse banco de dados será invadido (e já foi invadido várias vezes).
 > - Seus CPFs serão vendidos e usados em golpes, sequestros e fraudes.
 >
-> **A solução?** Compre criptomoedas diretamente de outras pessoas ou através de swaps descentralizados, nesse caso, você paga com Bitcoin ou Monero e não precisa entregar seus documentos.
+> ### **A solução?** 
+> Compre criptomoedas diretamente de outras pessoas (P2P) ou através de swaps descentralizados, nesse caso, a transação é feita diretamente entre pessoas sem intermediários.
 >
-> **Exemplos reais:**
+> ### **Exemplos reais:**
 > 
-> > **Vazamento pode ser o mais lesivo do Brasil”, segundo especialista**
+> > ### **Vazamento pode ser o mais lesivo do Brasil”, segundo especialista**
 > > 
 > > Especialistas (como a PSafe) alertaram que o vazamento com **223,74 milhões de CPFs** — incluindo pessoas já falecidas — poderia ser **o mais lesivo da história do Brasil**, pois expõe dados como nome, data de nascimento, e ainda está associado a uma base maior com foto, endereço, telefone, score de crédito, salário e benefícios do INSS. A Serasa negou ser a fonte; a Secretaria Nacional do Consumidor abriu investigação.
 > 
 > — [Infomoney, 2021 ↗](https://www.infomoney.com.br/consumo/223-milhoes-de-cpfs-vazamento-pode-ser-o-mais-lesivo-do-brasil-diz-especialista/)
 > 
-> > **Base com informações de 223 milhões de brasileiros vendida por R$ 95 mil**
+> > ### **Base com informações de 223 milhões de brasileiros vendida por R$ 95 mil**
 > > 
 > > A base com dados de **223 milhões de brasileiros** foi anunciada à venda em fórum de hackers por **0,3 bitcoin (≈ R$ 95 mil)**. O vendedor alegou que os dados vieram do sistema do **Poupatempo** (SP), versão negada pela Prodesp. Uma amostra gratuita de 10 milhões de registros (com duplicados) foi liberada para atrair compradores; o pacote completo trazia e-mail, WhatsApp, celular e endereço por CPF.
 > 
 > — [ESET, 2021 ↗](https://www.eset.com/blog/pt/miscellaneous/base-com-informacoes-de-223-milhoes-de-brasileiros-e-vendida-por-r-95-mil/)
 > 
-> > **PF investiga obtenção ilícita e vazamento de dados da Receita Federal**
+> > ### **PF investiga obtenção ilícita e vazamento de dados da Receita Federal**
 > > 
 > > A **Polícia Federal** deflagrou a **Operação Exfil (Dataleaks)**, autorizada por Alexandre de Moraes no inquérito das fake news, para investigar a **obtenção ilícita e venda de dados fiscais sigilosos** da Receita Federal e do Coaf de autoridades (ministros do STF, PGR e familiares). Três servidores da Receita e um do Serpro foram presos; o principal alvo, o empresário **Marcelo Paes Fernandez Conde**, pagava ~R$ 4,5 mil em espécie por lista de acessos.
 > 
@@ -160,7 +161,7 @@
 
 > [!WARNING]
 > **Aviso de privacidade (Soft-KYC):**
-> Este método não exige envio de fotos de documentos (selfie), mas **utiliza seu CPF e a chave Pix bancária para validação**. Isso significa que a operadora do swap sabe quem é você. É uma excelente porta de entrada pela praticidade, mas **não garante anonimato total**. Para compras 100% anônimas e sem vínculo com seu CPF, utilize plataformas P2P descentralizadas como [RoboSats ↗](https://learn.robosats.com/) ([Verifique o nível de privacidade no KYCnot.me ↗](https://kycnot.me/service/robosats)) ou [Bisq ↗](https://bisq.network/) ([Verifique o nível de privacidade no KYCnot.me ↗](https://kycnot.me/service/bisq)).
+> Este método não exige envio de fotos de documentos (selfie), mas **utiliza seu CPF e a chave Pix bancária para validação**. Isso significa que a operadora do swap sabe quem é você. É uma excelente porta de entrada pela praticidade, mas **não garante anonimato total**. Para compras 100% anônimas e sem vínculo com seu CPF, utilize plataformas P2P descentralizadas como [RoboSats ↗](https://learn.robosats.com/) ou [Bisq ↗](https://bisq.network/). [Saiba o nível de privacidade de cada uma em KYCnot.me ↗](https://kycnot.me/)
 
 ---
 
