@@ -28,6 +28,38 @@
 
 <h1 align="center" id="carteiras">02 | Carteiras</h1>
 
+## Custódia: Custodial vs. Não-Custodial
+
+- **Custodial (Centralizado):** Uma empresa (como uma corretora ou serviço web) guarda as chaves privadas por você. É como deixar dinheiro no banco: oferece a conveniência de recuperar a conta caso esqueça a senha, mas você não possui soberania. Se a instituição quebrar, sofrer intervenção judicial ou congelar sua conta, você perde o acesso imediato ao seu capital.
+
+> [!IMPORTANT]
+> **"Not your keys, not your coins"** *(Se não são suas chaves, não são suas moedas).*
+
+- **Não-Custodial (Soberano):** Apenas você detém as chaves privadas. Nenhuma empresa, governo ou terceiro pode congelar, confiscar ou impedir suas transações. A soberania é total, mas a responsabilidade pelo backup também é: se você perder suas palavras de recuperação (*seed phrase*), não existe suporte técnico para reaver o saldo.
+
+> [!CAUTION]
+> **Regras de ouro para sua chave de recuperação (Seed Phrase):**
+> - NUNCA tire fotos, capturas de tela ou cópias digitais.
+> - NUNCA salve em computadores, celulares, blocos de notas ou serviços em nuvem.
+> - NUNCA envie ou digite suas 12/24 palavras para ninguém (equipes de suporte legítimas jamais pedirão suas palavras).
+> - Guarde anotado à mão em papel resistente ou, preferencialmente, gravado em uma placa de aço.
+
+---
+
+## Conectividade: Hot Wallet vs. Cold Wallet
+
+- **Hot Wallet (Carteira Quente):** Aplicativos instalados em computadores ou celulares conectados à internet. Proporcionam muita agilidade para transacionar no dia a dia, mas possuem maior superfície de ataque por estarem expostos a vírus, malwares e invasões no sistema operacional.
+
+> [!TIP]
+> **Uso recomendado:** Pequenas quantias, despesas cotidianas e pagamentos instantâneos (como na Lightning Network).
+
+- **Cold Wallet (Carteira Fria):** Dispositivos ou métodos que mantêm as chaves privadas 100% isoladas da internet (como Hardware Wallets dedicadas ou computadores *air-gapped*). As transações são assinadas em ambiente offline antes de serem enviadas para a rede.
+
+> [!TIP]
+> **Uso recomendado:** Armazenamento seguro de longo prazo da sua reserva de valor e economias principais.
+
+---
+
 ### On-Chain · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain)
 > [!NOTE]
 > Transações registradas diretamente na blockchain do Bitcoin e protegidas pelo consenso de Proof of Work. Os blocos são produzidos, em média, a cada 10 minutos, mas o tempo de confirmação e as taxas variam conforme as condições da rede.
@@ -44,6 +76,8 @@
 ### Liquid · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#3-liquid-network)
 > [!NOTE]
 > Sidechain do Bitcoin criada em 2018 e operada por uma federação de empresas. O L-BTC é usado para movimentar valor e pagar taxas na rede, que também suporta outros ativos. Confidential Transactions podem ocultar valores e tipos de ativo, mas não tornam toda a atividade invisível.
+>
+> Stablecoin pareada em BRL que roda nativamente na Liquid. Carteiras Liquid suportam DePix sem necessidade de configurações extras. [Saiba mais sobre o DePix ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix)
 
 - [Blockstream Green](https://blockstream.com/app)
 - [AQUA Wallet](https://aqua.net/)
@@ -59,9 +93,7 @@
 > [!NOTE]
 > Protocolo de pagamentos que utiliza VTXOs, ou UTXOs virtuais, e rodadas coordenadas. O usuário não precisa administrar um canal Lightning tradicional, mas o funcionamento depende de um servidor ou operador.
 
-### DePix · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#6-depix)
-> [!NOTE]
-> Ativo emitido na Liquid Network. Carteiras compatíveis com a [Liquid](#liquid--saiba-mais-) podem armazenar e transacionar DePix.
+*(Experimental / Em desenvolvimento)*
 
 ### Monero · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#7-monero)
 > [!NOTE]
@@ -92,19 +124,27 @@
 
 <h1 align="center" id="comprando">03 | Comprando criptomoedas</h1>
 
-## A Receita Federal não é o problema: o verdadeiro problema são os vazamentos de dados
-A Receita Federal, por si só, não representa uma ameaça imediata. Eventualmente, você poderá ser cobrado por multas ou solicitado a cumprir algumas obrigações que não comprometem sua liberdade pessoal. O real problema reside nos vazamentos de dados que ocorrem anualmente. Assim que é publicada a declaração anual da Receita Federal, ocorre um vazamento sistemático de todos esses dados, permitindo que criminosos os utilizem para golpes online em qualquer lugar.
+## O perigo
 
-**Exemplos históricos incluem:**
+O maior risco ao adquirir criptomoedas através de vias tradicionais com [KYC](#o-que-é-kyc) não é apenas o escrutínio governamental, é a fragilidade da custódia dos seus dados pessoais.
+
+Toda vez que você envia uma foto do seu documento e comprovante de residência para uma corretora ou instituição financeira, você alimenta um banco de dados que, historicamente, se tornará alvo de invasões. No Brasil, vazamentos massivos de CPFs e dados fiscais alimentam diariamente redes de engenharia social, sequestros e golpes direcionados.
+
+**Exemplos históricos:**
 - 2021: [“Vazamento pode ser o mais lesivo do Brasil”, segundo especialista ↗](https://www.infomoney.com.br/consumo/223-milhoes-de-cpfs-vazamento-pode-ser-o-mais-lesivo-do-brasil-diz-especialista/) **(Infomoney)**
 - 2021: [Base com informações de 223 milhões de brasileiros vendida por R$ 95 mil ↗](https://www.eset.com/blog/pt/miscellaneous/base-com-informacoes-de-223-milhoes-de-brasileiros-e-vendida-por-r-95-mil/) **(ESET)**
 - 2026: [PF investiga obtenção ilícita e vazamento de dados da Receita Federal ↗](https://www.gov.br/pf/pt-br/assuntos/noticias/2026/04/policia-federal-investiga-obtencao-ilicita-e-vazamento-de-dados-da-receita-federal) **(Governo)**
 
-Mesmo quando você declara corretamente, com todos os detalhes precisos, isso pode se transformar em uma oportunidade para criminosos explorarem seus dados.
+O Bitcoin e o Monero funcionam como ferramentas de **autodefesa financeira**. Contudo, ferramentas potentes exigem disciplina: se a entrada (o método de compra) estiver atrelada à sua identidade física, o propósito da privacidade on-chain é anulado logo na origem.
 
-O Bitcoin é uma arma! Ele pode servir pra você atacar alguém, financiar um negócio ou simplesmente se defender — seja de um governo opressor ou de confisco. E olha que, igual a qualquer arma que protege a sua família, se você não souber usar direito, pode muito bem dar um tiro no pé... ou acertar a própria família e se ferrar muito mais ainda.
+## Como adquirir sem KYC (Peer-to-Peer e Swaps)
 
-Para parar de ser vítima e começar a ser o atirador, siga este roteiro. Sem desculpas.
+Para preservar sua identidade, priorize canais diretos entre pessoas (P2P) ou pontes que não exijam verificação de identidade:
 
-## Pronto para começar?
-- [Depix.Online e DepixSwap ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Comprando-Bitcoin#depixonline-e-depixswap)
+### 1. Peer-to-Peer (P2P)
+- [RoboSats](https://learn.robosats.com/) · [Ficha no KYCnot.me ↗](https://kycnot.me/service/robosats): Plataforma de câmbio de bitcoins ponto a ponto sem KYC que funciona exclusivamente no Navegador Tor, liquidando transações pela rede Lightning, com cada ordem sendo realizada por meio de um novo avatar de robô.
+- [Bisq](https://bisq.network/) · [Ficha no KYCnot.me ↗](https://kycnot.me/service/bisq): Rede descentralizada de câmbio de bitcoins operada como um aplicativo de código aberto para desktop, na qual as negociações são realizadas diretamente entre os usuários, sem que nenhuma empresa administre o livro de ordens.
+
+### 2. Swaps
+- [DePix](https://depix.online/) + [SideSwap](https://sideswap.io/) · [Comprando passo a passo ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Comprando-Bitcoin#depixonline-e-depixswap): Combinação que permite adquirir Reais tokenizados na Liquid Network via Pix sem intermediários centralizados e trocá-los de forma direta e confidencial por Bitcoin.
+
