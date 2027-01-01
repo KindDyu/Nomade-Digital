@@ -1,15 +1,14 @@
 > A privacidade financeira é um direito. Este guia reúne recursos para quem busca **soberania, dinheiro incensurável e o menor rastro de vigilância possível**.
 
-<!-- ## § | Índice ────────────────────────────────────────── -->
 <h1 align="center" id="Índice">§ | Índice</h1>
 
 1. [Introdução](#introducao)
 2. [Carteiras](#carteiras)
+3. [Comprando criptomoedas](#comprando)
 
-<!--  ## 01 | Introdução ───────────────────────────────────── -->
 <h1 align="center" id="introducao">01 | Introdução</h1>
 
-### O que é KYC?
+## O que é KYC?
 
 > [!IMPORTANT]
 > KYC significa *Know Your Customer* (Conheça seu cliente), um processo projetado para proteger instituições financeiras contra fraude, corrupção, lavagem de dinheiro e financiamento ao terrorismo.
@@ -18,7 +17,7 @@
 
 — [KYCnot.me ↗](https://kycnot.me/about#what-is-kyc) [Traduzido do inglês]
 
-### Por que apenas Bitcoin e Monero?
+## Por que apenas Bitcoin e Monero?
 
 > [!IMPORTANT]
 > **Bitcoin:** É a centelha inicial da moeda descentralizada. Um projeto sólido com uma comunidade forte. É a criptomoeda mais conhecida e difundida.
@@ -27,7 +26,6 @@
 
 — [KYCnot.me ↗](https://kycnot.me/about#why-only-bitcoin-and-monero) [Traduzido do inglês]
 
-<!-- ## 02 | Carteiras ────────────────────────────────────── -->
 <h1 align="center" id="carteiras">02 | Carteiras</h1>
 
 ### On-Chain · [Saiba mais ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Redes-do-Bitcoin:-Guia-Completo#1-on-chain)
@@ -91,3 +89,22 @@
 - [Ledger Nano Gen5](https://shop.ledger.com/pt/pages/ledger-nano-gen5) (R$ 1.049)
 - [Ledger Flex](https://shop.ledger.com/pt/pages/ledger-flex) (R$ 1.459)
 -->
+
+<h1 align="center" id="comprando">03 | Comprando criptomoedas</h1>
+
+## A Receita Federal não é o problema: o verdadeiro problema são os vazamentos de dados
+A Receita Federal, por si só, não representa uma ameaça imediata. Eventualmente, você poderá ser cobrado por multas ou solicitado a cumprir algumas obrigações que não comprometem sua liberdade pessoal. O real problema reside nos vazamentos de dados que ocorrem anualmente. Assim que é publicada a declaração anual da Receita Federal, ocorre um vazamento sistemático de todos esses dados, permitindo que criminosos os utilizem para golpes online em qualquer lugar.
+
+**Exemplos históricos incluem:**
+- 2021: [“Vazamento pode ser o mais lesivo do Brasil”, segundo especialista ↗](https://www.infomoney.com.br/consumo/223-milhoes-de-cpfs-vazamento-pode-ser-o-mais-lesivo-do-brasil-diz-especialista/) **(Infomoney)**
+- 2021: [Base com informações de 223 milhões de brasileiros vendida por R$ 95 mil ↗](https://www.eset.com/blog/pt/miscellaneous/base-com-informacoes-de-223-milhoes-de-brasileiros-e-vendida-por-r-95-mil/) **(ESET)**
+- 2026: [PF investiga obtenção ilícita e vazamento de dados da Receita Federal ↗](https://www.gov.br/pf/pt-br/assuntos/noticias/2026/04/policia-federal-investiga-obtencao-ilicita-e-vazamento-de-dados-da-receita-federal) **(Governo)**
+
+Mesmo quando você declara corretamente, com todos os detalhes precisos, isso pode se transformar em uma oportunidade para criminosos explorarem seus dados.
+
+O Bitcoin é uma arma! Ele pode servir pra você atacar alguém, financiar um negócio ou simplesmente se defender — seja de um governo opressor ou de confisco. E olha que, igual a qualquer arma que protege a sua família, se você não souber usar direito, pode muito bem dar um tiro no pé... ou acertar a própria família e se ferrar muito mais ainda.
+
+Para parar de ser vítima e começar a ser o atirador, siga este roteiro. Sem desculpas.
+
+## Pronto para começar?
+- [Depix.Online e DepixSwap ↗](https://github.com/KindDyu/Nomade-Digital/wiki/Comprando-Bitcoin#depixonline-e-depixswap)
