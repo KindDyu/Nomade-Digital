@@ -134,7 +134,7 @@
 > - Esse banco de dados será invadido (e já foi invadido várias vezes).
 > - Seus CPFs serão vendidos e usados em golpes, sequestros e fraudes.
 >
-> **A solução?** Use Bitcoin ou Monero para comprar criptomoedas, mas lembre-se: se o método de compra exigiu seu documento, você já perdeu parte da privacidade.
+> **A solução?** Compre criptomoedas diretamente de outras pessoas ou através de swaps descentralizados, nesse caso, você paga com Bitcoin ou Monero e não precisa entregar seus documentos.
 >
 > **Exemplos reais:**
 > 
